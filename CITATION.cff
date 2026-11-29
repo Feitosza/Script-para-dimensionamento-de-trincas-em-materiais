@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se usar este código, por favor cite-o como abaixo."
+title: "Dimensionamento de trincas em imagens de campos de fases"
+type: software
+authors:
+  - family-names: "Toledo"
+    given-names: "Arthur Feitosa Alves"
+    affiliation: "Faculdade de Engenharia Mecânica, Universidade Estadual de Campinas"
+year: 2026
+license: MIT
+repository-code: "https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO"
+keywords:
+  - campos de fases
+  - fratura
+  - segmentação de imagens
+  - MATLAB
