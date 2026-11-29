@@ -28,7 +28,7 @@ Casos tratados: trincas horizontais, inclinadas e verticais; corpos que não ocu
 
 1. Baixe o repositório: botão **Code → Download ZIP**, ou use
    ```
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/Feitosza/Script-para-dimensionamento-de-trincas-em-materiais.git
    ```
 2. Abra o MATLAB na pasta do repositório.
 3. Edite os parâmetros no início do arquivo `esqueleto13_2.m` (tabela abaixo).
@@ -80,7 +80,7 @@ Nas imagens sintéticas (`faixa_solo` e `xadrez`), troque `cor_alvo` para `[255,
 
 Se usar este código, cite:
 
-> TOLEDO, A. F. A. *Dimensionamento de trincas em imagens de campos de fases* (código MATLAB). Faculdade de Engenharia Mecânica, Unicamp, 2026. Disponível em: https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO
+> TOLEDO, A. F. A. *Dimensionamento de trincas em imagens de campos de fases* (código MATLAB). Faculdade de Engenharia Mecânica, Unicamp, 2026. Disponível em: https://github.com/Feitosza/Script-para-dimensionamento-de-trincas-em-materiais.git
 
 O GitHub também gera a citação pelo botão **Cite this repository**, a partir do arquivo `CITATION.cff`.
 
